@@ -1,0 +1,7 @@
+{
+  "name": "心宇",
+  "description": "A visual daily time management tool combining Time Blocking and the Eisenhower Matrix to optimize productivity and time perception.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
